@@ -1,12 +1,39 @@
-# BELMO official portfolio
+# Mohammad Belal Zaqaibeh — BELMO
 
-Static, bilingual, search-friendly website. Review the public content (especially Arabic name spelling and project statuses) before publishing.
+[![BELMO engineering portfolio](assets/belmo-profile-banner.svg)](https://iambelmo.github.io/)
 
-1. Create a public repository named `iamBELMO.github.io` in your iamBELMO account.
-2. Upload all files and the `ar` directory at the repository root, including `.nojekyll`.
-3. Settings > Pages > Deploy from a branch > main > / (root) > Save.
-4. Open https://iambelmo.github.io/ and confirm it works.
-5. Add the URL prefix in Google Search Console. Verify using its provided HTML file, then submit sitemap.xml and request indexing for / and /ar/.
-6. Set GitHub and LinkedIn display names to Mohammad Belal Zaqaibeh (BELMO) and link your site.
+[Live English website](https://iambelmo.github.io/) · [الموقع العربي](https://iambelmo.github.io/ar/)
 
-No personal phone, student ID, personal email or CV PDF is included. Google indexing and ranking are not guaranteed.
+A static, bilingual engineering portfolio for Mohammad Belal Zaqaibeh (BELMO), AI & Robotics student at Jadara University, Jordan. It presents software projects, academic research, robotics and embedded systems, achievements and credentials.
+
+## Features
+
+- Twelve English and Arabic portfolio pages with corresponding language links.
+- Searchable and filterable catalog of 29 grouped project and research entries.
+- Responsive layout, accessible navigation and reduced-motion styling.
+- Static crawlable content, canonical URLs, structured metadata, robots.txt and sitemap.xml.
+
+## Repository structure
+
+| Path | Purpose |
+| --- | --- |
+| index.html, ar/index.html | Bilingual main pages |
+| about/, research/, robotics/, software/, achievements/ | English topic pages |
+| ar/ | Arabic counterparts |
+| style.css, portfolio.js | Presentation and project filtering |
+| sitemap.xml, robots.txt | Search discovery |
+| assets/ | Visual identity assets |
+
+## Local development
+
+No build dependencies are required. From the repository root, run `python3 -m http.server 8000` and open http://localhost:8000/.
+
+## Deployment and search
+
+GitHub Pages deploys the main branch from its root. Preserve the Google verification file and canonical URLs. Update the sitemap when adding pages. Search indexing, ranking and AI summaries are not guaranteed. Do not publish private contact details, student IDs or the full private CV.
+
+## بالعربية
+
+الموقع الرسمي لمحمد بلال زقيبه (BELMO)، يعرض المشاريع والأبحاث والمهارات والإنجازات التقنية بالعربية والإنجليزية، ويميز بين الأبحاث الأكاديمية والمشاريع المنشورة والنماذج قيد التطوير.
+
+Research results are reported from project documentation and are not independently audited. Medical research is not clinically validated.
