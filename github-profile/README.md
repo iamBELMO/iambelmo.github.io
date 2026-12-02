@@ -43,6 +43,18 @@ I am Mohammad Belal Zaqaibeh, known online as BELMO, a fourth-year Artificial In
 
 Research metrics are reported from project documentation, not independently audited benchmarks. Some research projects do not have public source repositories.
 
+## Additional engineering project highlights
+
+| Project | Recovered development milestone | Technical overview |
+| :--- | :--- | :--- |
+| **BELMO CITY 7** | Godot 4 and ROS 2 Jazzy emergency-response simulation; supplied validation reports 46 Python tests and eight camera checks. | [Robotics portfolio](https://iambelmo.github.io/robotics/) |
+| **Warehouse ROS2** | Educational ROS 2 workspace with eight packages and thirteen nodes, custom navigation action and reset service. | [Robotics portfolio](https://iambelmo.github.io/robotics/) |
+| **Elemental Nexus** | Team research, Week 1 environment foundation; supplied test log records 147 passing tests. No trained agent in this milestone. | [Robotics portfolio](https://iambelmo.github.io/robotics/) |
+| **MovieSearch** | Python/Tkinter review retrieval with TF-IDF, cosine similarity, caching and ten unit tests. | [Software portfolio](https://iambelmo.github.io/software/) |
+| **Diabetic Retinopathy Research** | Experimental CNN research with patient-aware splitting, attention, Grad-CAM and phased evaluation. | [Research portfolio](https://iambelmo.github.io/research/) |
+
+The project links above are public portfolio descriptions, not public source repositories. The recovered code is being prepared for separate repositories; research and team work require publication review. Reported historical tests were not rerun in this documentation update.
+
 ## Engineering toolkit
 
 | Domain | Technologies used or explored |
