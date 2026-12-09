@@ -1,98 +1,54 @@
-<div align="center">
+<a href="https://iambelmo.github.io/"><img src="https://raw.githubusercontent.com/iamBELMO/iambelmo.github.io/main/assets/studio-banner.svg" alt="Mohammad Belal Zaqaibeh — BELMO, engineering portfolio" width="100%"></a>
 
 # Mohammad Belal Zaqaibeh
 
-## BELMO
+I build intelligent systems, robotics simulations and practical software. Fourth-year AI & Robotics student at Jadara University, Jordan; founder of BELMO LABS.
 
-<a href="https://iambelmo.github.io/"><img src="https://raw.githubusercontent.com/iamBELMO/iambelmo.github.io/main/assets/belmo-profile-banner.svg" alt="Mohammad Belal Zaqaibeh — BELMO | Engineering portfolio" width="100%"></a>
+[Portfolio](https://iambelmo.github.io/) · [Complete project archive](https://iambelmo.github.io/#archive) · [العربية](https://iambelmo.github.io/ar/) · [LinkedIn](https://www.linkedin.com/in/mohammad-zaqaibeh-37a132370) · [Email](mailto:zaqaibehmhd@gmail.com)
 
-**AI & Robotics Student · Software Developer · Applied AI Research**
+## Selected work
 
-[Official portfolio](https://iambelmo.github.io/) · [العربية](https://iambelmo.github.io/ar/) · [LinkedIn](https://www.linkedin.com/in/mohammad-zaqaibeh-37a132370)
+| Project | Engineering focus | Explore |
+|---|---|---|
+| **SKYFORGE** | Civilian search-and-rescue research simulation; live ROS integration unverified. | [Case study](https://iambelmo.github.io/#work-skyforge) |
+| **PHARMA GUARDIAN** | Inventory agent with human approval; RoboCraft Phase 2 qualification, synthetic data. | [Case study](https://iambelmo.github.io/#work-pharma) |
+| **Elemental Nexus** | Reproducible environments, exploration policies and episode replay. | [Case study](https://iambelmo.github.io/#work-void) |
+| **BMOX** | Bilingual career platform with profiles, applications and messaging. | [Application](https://bmox.expo.app/) |
+| **CoreFix** | Interactive diagnostics and maintenance learning. | [Source](https://github.com/iamBELMO/corefix) · [Demo](https://iambelmo.github.io/corefix/) |
+| **ZERO_TRACE** | Fictional cybersecurity puzzles for safe educational exploration. | [Source](https://github.com/iamBELMO/ZERO_TRACE) · [Demo](https://iambelmo.github.io/ZERO_TRACE/) |
 
-</div>
+<a href="https://iambelmo.github.io/#work-skyforge"><img src="https://raw.githubusercontent.com/iamBELMO/iambelmo.github.io/main/assets/skyforge.webp" alt="SKYFORGE simulation capture" width="49%"></a> <a href="https://iambelmo.github.io/#work-void"><img src="https://raw.githubusercontent.com/iamBELMO/iambelmo.github.io/main/assets/void.webp" alt="Elemental Nexus environment capture" width="49%"></a>
 
-## About me
+## Engineering archive
 
-I am Mohammad Belal Zaqaibeh, known online as BELMO, a fourth-year Artificial Intelligence & Robotics student at Jadara University, Jordan (2026). I build software products, explore machine learning and autonomous systems, and document engineering experiments. My work spans medical computer vision, reinforcement learning, robotics simulation, embedded systems and defensive cybersecurity research. I also develop educational technology concepts under BELMO LABS.
+**AI & research** — [PHARMA GUARDIAN](https://iambelmo.github.io/#archive-pharma) · [VOID / Elemental Nexus](https://iambelmo.github.io/#archive-void) · [Driver Drowsiness Detection](https://iambelmo.github.io/#archive-drowsiness) · [MovieSearch](https://iambelmo.github.io/#archive-movie) · [Diabetic Retinopathy Research](https://iambelmo.github.io/#archive-retina) · [Lunar Lander / Rainbow DQN](https://iambelmo.github.io/#archive-lunar) · [Solana Blockchain ML Analysis](https://iambelmo.github.io/#archive-solana) · [NEXUS Linux AI Agent](https://iambelmo.github.io/#archive-nexus) · [Face Detection & Video Search](https://iambelmo.github.io/#archive-face)
 
-محمد بلال زقيبه (BELMO) — طالب ذكاء اصطناعي وروبوتات في جامعة جدارا بالأردن، ومطور برمجيات وباحث تقني وصاحب مبادرة BELMO LABS. أعمل على الأنظمة الذكية والمحاكاة والأبحاث والتطبيقات التعليمية.
+**Robotics** — [SKYFORGE](https://iambelmo.github.io/#archive-skyforge) · [BELMO CITY V7 / RESCUE](https://iambelmo.github.io/#archive-city) · [Autonomous Warehouse ROS 2](https://iambelmo.github.io/#archive-warehouse) · [Autonomous & RC Vehicles](https://iambelmo.github.io/#archive-vehicles) · [Flying-Insect Tracking Concept](https://iambelmo.github.io/#archive-insect) · [Spider Robot](https://iambelmo.github.io/#archive-spider)
 
-## Selected engineering work
+**Security** — [ZERO_TRACE](https://iambelmo.github.io/#archive-zero) · [Network Intrusion Detection](https://iambelmo.github.io/#archive-intrusion) · [Data Poisoning Detection](https://iambelmo.github.io/#archive-poisoning) · [RF & Wireless Security Research](https://iambelmo.github.io/#archive-rf) · [Web Development & Security](https://iambelmo.github.io/#archive-websec) · [Four-Layer Encryption Challenge](https://iambelmo.github.io/#archive-cipher)
 
-| Project | Technical focus | Explore |
-| :--- | :--- | :--- |
-| **CoreFix** | Bilingual maintenance simulator · 64 modeled faults · diagnostics and scoring | [Source](https://github.com/iamBELMO/corefix) · [Demo](https://iambelmo.github.io/corefix/) |
-| **DUKO** | Multiplayer web game · server-side game rules · sessions · documented automated tests | [Source](https://github.com/iamBELMO/DUKO) · [Demo](https://iambelmo.github.io/DUKO/) |
-| **ZERO_TRACE** | Cybersecurity-themed educational puzzle game · 20 simulated missions | [Source](https://github.com/iamBELMO/ZERO_TRACE) · [Demo](https://iambelmo.github.io/ZERO_TRACE/) |
-| **BMOX** | Bilingual career platform · React Native, Expo, TypeScript, Supabase | [Demo](https://bmox.expo.app/) |
-| **BELMO Portfolio** | Bilingual static engineering portfolio · 12 public pages · structured metadata | [Source](https://github.com/iamBELMO/iambelmo.github.io) · [Website](https://iambelmo.github.io/) |
+**Full-stack** — [BMOX](https://iambelmo.github.io/#archive-bmox) · [CoreFix](https://iambelmo.github.io/#archive-corefix) · [DUKO CLUB](https://iambelmo.github.io/#archive-duko) · [Men Al Zahaq](https://iambelmo.github.io/#archive-men) · [BMO E-Learning](https://iambelmo.github.io/#archive-bmo) · [BELMO Studio / Portfolio](https://iambelmo.github.io/#archive-portfolio)
 
-## December 2026 — latest engineering work
+**Embedded** — [Embedded Wireless Communications](https://iambelmo.github.io/#archive-wireless) · [Examination Room Device Detection](https://iambelmo.github.io/#archive-exam) · [Marine & Aerial Monitoring Tower](https://iambelmo.github.io/#archive-tower) · [DC Motor System Identification](https://iambelmo.github.io/#archive-motor) · [PSP Linux Transformation](https://iambelmo.github.io/#archive-psp) · [Universal IR/RF Remote](https://iambelmo.github.io/#archive-remote)
 
-| Project | Contribution and documented evidence |
-| :--- | :--- |
-| **PHARMA GUARDIAN** | Agentic AI for synthetic pharmacy inventory; RoboCraft 2.0.0 Phase 2 qualification. v1.0.1: 200 SKUs, 72,000 synthetic demand records, 41 reported passing tests, 87.5% stockout recall; forecast MAE 4.155 vs 12.5175 baseline. |
-| **BELMO SKYFORGE** | Civilian search-and-rescue swarm research simulation, 30 drones, Godot 4 and ROS 2 Jazzy; designed 34-node architecture. Live ROS integration and physical flight unverified. |
-| **Elemental Nexus — Week 2** | Random and deterministic exploration policies, recording and replay; 155 reported passing tests. PPO training remains a research objective. |
-| **Driver Drowsiness Detection** | Technical project support: Python, OpenCV, MediaPipe and EAR-based eye-closure warning. Eight reported software checks; camera and audio operation unverified. Educational prototype, not a validated safety system. |
-| **ROS 2 Jazzy Beginner Guide** | 19-page practical educational resource covering nodes, topics, services, actions and terminal exercises. Formal adoption not confirmed. |
-| **DUKO CLUB** | TypeScript, Cloudflare Workers, D1; 57 reported passing tests. [Source](https://github.com/iamBELMO/DUKO) · [Demo](https://iambelmo.github.io/DUKO/). |
+**Education** — [BELMO LABS](https://iambelmo.github.io/#archive-labs) · [ROS 2 Jazzy Practical Guide](https://iambelmo.github.io/#archive-guide)
 
-[Full project update (English)](https://iambelmo.github.io/#december-projects) · [التحديث بالعربية](https://iambelmo.github.io/ar/#december-projects)
+BELMO LABS concepts: Study Twin, Viva Simulator, Weakness Detector, Lecture Intelligence and Exam Readiness Score. These are educational concepts, not verified production releases.
 
-The figures are from project documentation; no fresh integration testing is claimed. Some source repositories are not publicly available.
+[Browse and filter the complete archive](https://iambelmo.github.io/#archive)
 
-## Research & robotics
+## Research & toolkit
 
-| Area | Project and reported outcome |
-| :--- | :--- |
-| Medical AI | Diabetic retinopathy classification — 80.85% held-out accuracy, 0.7167 QWK; academic prototype, not clinically validated. |
-| Reinforcement learning | Rainbow DQN Lunar Lander — 20/20 successful final simulation test episodes. |
-| Defensive security ML | Intrusion detection — macro recall of 0.98 in the documented class-weighted experiment. |
-| Autonomous systems | ROS 2 Jazzy warehouse simulation — 13 nodes; sensing, planning, coordination and safety supervision. |
-| Intelligent agents | Elemental Nexus (VOID) — research prototype developed by BELMO on reproducible procedural environments and hidden-rule discovery. |
-| Embedded research | Wireless communications graduation project — grade 98/100. |
+**Research:** Medical computer vision and explainable CNNs · Reinforcement learning · Defensive machine learning · Embedded communications.
 
-[Research methodology and limitations](https://iambelmo.github.io/research/) · [Robotics portfolio](https://iambelmo.github.io/robotics/) · [Achievements and credentials](https://iambelmo.github.io/achievements/)
+**AI / Robotics:** Python, PyTorch, OpenCV, ROS 2, Godot, Gymnasium  
+**Software:** TypeScript, React Native, FastAPI, PostgreSQL, Supabase  
+**Systems:** Linux, Git, ESP32, Arduino
 
-Research metrics are reported from project documentation, not independently audited benchmarks. Some research projects do not have public source repositories.
+**Current focus:** Agentic AI and reproducible autonomous-systems experiments.  
+**Open to:** Internships, junior engineering roles, research collaborations and scholarships.
 
-## Additional engineering project highlights
+*Some research and competition source repositories remain private. Project captures and descriptions do not imply production deployment.*
 
-| Project | Recovered development milestone | Technical overview |
-| :--- | :--- | :--- |
-| **BELMO CITY 7** | Godot 4 and ROS 2 Jazzy emergency-response simulation; supplied validation reports 46 Python tests and eight camera checks. | [Robotics portfolio](https://iambelmo.github.io/robotics/) |
-| **Warehouse ROS2** | Educational ROS 2 workspace with eight packages and thirteen nodes, custom navigation action and reset service. | [Robotics portfolio](https://iambelmo.github.io/robotics/) |
-| **Elemental Nexus** | Week 1 environment foundation developed by BELMO; supplied test log records 147 passing tests. No trained agent in this milestone. | [Robotics portfolio](https://iambelmo.github.io/robotics/) |
-| **MovieSearch** | Python/Tkinter review retrieval developed by BELMO with TF-IDF, cosine similarity, caching and ten unit tests. | [Software portfolio](https://iambelmo.github.io/software/) |
-| **Diabetic Retinopathy Research** | Experimental CNN research with patient-aware splitting, attention, Grad-CAM and phased evaluation. | [Research portfolio](https://iambelmo.github.io/research/) |
-
-The project links above are public portfolio descriptions, not public source repositories. The recovered code is hosted in private repositories; academic publication requirements and release permissions should be reviewed before public access. Reported historical tests were not rerun in this documentation update.
-
-## Engineering toolkit
-
-| Domain | Technologies used or explored |
-| :--- | :--- |
-| AI & Data | Python · PyTorch · OpenCV · NumPy · Pandas · scikit-learn · Grad-CAM |
-| Robotics & Embedded | ROS 2 Jazzy · Gymnasium · Pygame · ESP32 · Arduino · Raspberry Pi |
-| Web & Mobile | JavaScript · TypeScript · React Native · Expo · HTML · CSS |
-| Backend & Systems | FastAPI · PostgreSQL · Supabase · SQLite · Linux · Git · CUDA |
-
-## Credentials
-
-Eight Cisco Networking Academy credentials and one IEEE credential are listed in my [engineering portfolio](https://iambelmo.github.io/achievements/). The IEEE credential title has not been specified in the public documentation.
-
-## Connect
-
-I am interested in junior engineering opportunities, research collaborations and practical software projects.
-
-- Portfolio: [iambelmo.github.io](https://iambelmo.github.io/)
-- LinkedIn: [Mohammad Belal Zaqaibeh](https://www.linkedin.com/in/mohammad-zaqaibeh-37a132370)
-- GitHub: [iamBELMO](https://github.com/iamBELMO)
-
-<div align="center">
-
-**BELMO · Build. Experiment. Test. Document.**
-
-</div>
+---
+[zaqaibehmhd@gmail.com](mailto:zaqaibehmhd@gmail.com)
