@@ -22,6 +22,16 @@
 #closeBoard{flex:0 0 10cqw;font-size:6cqw;padding:0;height:10cqw}
 #ranking button:disabled{opacity:.4}#ladder .self{background:#caff0212;color:#caff02}
 @media(max-height:540px){#identity,#follow{max-height:92dvh}}
+#home:before{content:'';position:absolute;inset:0;backdrop-filter:blur(6px);background:radial-gradient(ellipse at 50% 38%,#0e173811,#190b31ae 40%,#041322fa 74%),linear-gradient(#10142a 3%,#080a2966 38%,#160625 68%)}
+#homeMute,#styleBtn{z-index:2}
+#logo,#brand{position:absolute;left:0;width:100%;text-align:center}
+#brand{top:3.2%;font:900 3.3cqw Arial;letter-spacing:.52cqw;color:#92f7ff}
+#logo{top:7%;font-weight:1000;font-size:12cqw;transform:rotate(-4deg);text-shadow:0 1cqw #621359,0 2cqw 3cqw #030711}
+#ride{position:absolute;width:68cqw;height:68cqw;top:14%;left:16cqw;overflow:hidden;filter:drop-shadow(0 0 2.3cqw #ff336644);animation:bob 1.2s ease-in-out infinite alternate}
+#demoCar{position:absolute;width:600%;height:400%;left:-300%;top:0;pointer-events:none}
+#podium{position:absolute;top:46%;left:9%;width:82%;height:10%;background:#200e3da8;border:.6cqw solid #fa459d;border-radius:50%;box-shadow:0 0 2.4cqw #f22a83,inset 0 0 4cqw #fd358e}
+@keyframes bob{to{transform:translateY(-1.5cqw) rotate(1deg)}}
+@media(prefers-reduced-motion:reduce){#ride{animation:none}}
 #home #front{height:61cqw;padding:6.1cqw 6cqw 3cqw;background:linear-gradient(transparent,#040e1f 10%,#040e1f 100%)}
 #home #front h1{font-size:6.3cqw;line-height:1.05}
 #home #front p{font-size:3.7cqw;margin-top:1.2cqw;color:#b3d8f1}
@@ -59,6 +69,10 @@
 <div id=steer dir=ltr><button id=left aria-label="يسار">←</button><button id=jump dir=rtl>اقفز ↑</button><button id=right aria-label="يمين">→</button></div></div><div id=guide></div></section>
 <div id=danger hidden></div><div id=replayTag hidden>↶ إعادة آخر ٣ ثواني</div>
 <section id=home><button id=homeMute aria-label="الصوت">♪</button><button id=styleBtn>الأزياء</button>
+<div id=brand dir=ltr>✦ BELMO LABS ✦</div>
+<div id=logo>قوّة <b>المجوز</b></div>
+<div id=podium></div>
+<div id=ride><img alt="سيفيا خمري وفوقها زومبي بغنّي" id=demoCar></div>
 <div id=front><h1>بطولة <b>المطاردة</b></h1>
 <p id=limit>٧ محاولات للبطولة • التدريب مفتوح</p>
 <button class=main id=begin>العب البطولة</button>
@@ -2636,6 +2650,7 @@ for(let e of document.querySelectorAll('[data-home]'))e.onclick=home
 for(let e of document.querySelectorAll('[data-return]'))e.onclick=()=>popup(prev==='pause'?'paused':'')
 $('train').onclick=$('pick').onclick=()=>openHelp('select')
 $('help').onclick=$('study').onclick=()=>openHelp('manual')
+$('demoCar').src=media.rally
 $('begin').onclick=enterCup
 $('retryTraining').onclick=()=>start(offset,true)
 $('band').onpointerdown=e=>{e.preventDefault();input('band')}
