@@ -26,8 +26,8 @@
 #home #front h1{font-size:6.3cqw;line-height:1.05}
 #home #front p{font-size:3.7cqw;margin-top:1.2cqw;color:#b3d8f1}
 #home #front .main{font-size:6.4cqw;line-height:1.15;padding:3.4cqw 2cqw;margin:2.2cqw 0 3.5cqw}
-#home #front .row button{font-size:4.2cqw;padding:2.7cqw 0}
-#home #front .tag{font-size:3.2cqw;margin-top:1.9cqw}
+#home #front .row button{font-size:4.2cqw;padding:2cqw 0;line-height:1.35}
+#home #front .tag{font-size:3.2cqw;margin-top:.75cqw;line-height:1.1}#home #front .tag:empty{display:none}
 #homeMute{top:.8%;left:1%;width:12cqw;height:12cqw;background:#061527}
 #alias:read-only{color:#bfff00}
 #limit{color:#baff00}#again:disabled{filter:grayscale(.7)}
@@ -63,7 +63,7 @@
 <p id=limit>٧ محاولات للبطولة • التدريب مفتوح</p>
 <button class=main id=begin>العب البطولة</button>
 <div class=row><button id=train>تدريب</button><button id=leaders>الترتيب</button><button id=help>القدرات</button></div>
-<span class=tag>أطول وقت صمود بفوز</span></div></section>
+<span class=tag></span></div></section>
 <div id=shade hidden><section class=pane id=identity hidden>
 <div class=kicker dir=ltr>BELMO LABS &nbsp; / &nbsp; 01</div>
 <h2>شو نناديك؟</h2>
@@ -2006,7 +2006,7 @@ function visuals(canvas,Renderer){
   if(p==='lift')H.root.rotation.y=pi
   if(s.dead){let f=s.deathProgress||0;H.root.position.y+=s.fallTime===t?-4*f*f:2.2*Math.sin(pi*f);H.root.rotation.z+=pi*2.45*f}
   bandShow(s,big,cam,env,back)
-  for(let b of s.items){let o=show(b.kind,icons[b.kind],1.59*b.lane,.68+land+.09*Math.sin(t*7),b.left*(p==="concert"?-2.65:2.51));o.rotation.x=p==="concert"?-.15:-.58}
+  for(let b of s.items){let o=show(b.kind,icons[b.kind],1.59*b.lane,.68+land+.09*Math.sin(t*7),b.left*(p==="concert"?-2.65:-2.51));o.rotation.x=p==="concert"?-.15:-.58}
   for(let b of s.shots){
    let f=(t-b.time)/.38,id=b.key==='veg'?'ve'+b.fruit:b.key
    if(b.key==='fist')continue
@@ -2248,7 +2248,7 @@ async function fallback(canvas){
    at(500+302*b.lane,1155-286*b.left,1,.085*Math.cos(a*7),()=>{
     oval(0,0,91,'#05091f99','#ff38c8');rect(-41,-57,82,114,black,12);oval(0,-33,16,gold);oval(0,16,33,gold);oval(0,16,23,black)
    })
-  }else icon(b.kind,500+302*b.lane,1139+214*b.left)
+  }else icon(b.kind,500+302*b.lane,1139-223*b.left)
   for(let h of s.attack){
    let v=h.left/h.max,Y=1182+v*278,X=500+h.lane*302
    if(h.kind==='pit')continue
@@ -2339,8 +2339,8 @@ function overlay(s){
   if(p==='press'||p==='crane'){
    let tx=p==='press'?270+Math.sin((a-.96)*2.85)*145:270+aim(s)*106,good=match(s)
    let ox=p==='press'?270:270+s.bx*106
-   box(88,652,364,21,'#020e21db',11);box(ox-54,653,108,19,'#98ff21',10);box(tx-5,646,10,34,'white',5)
-   box(135,677,270,38,'#020a1acf',18);text(good?'اضغط هسّا!':'استنّى المؤشّر الأخضر',270,696,18,good?'#ceff55':'white')
+   box(88,501,364,21,'#020e21db',11);box(ox-54,502,108,19,'#98ff21',10);box(tx-5,495,10,34,'white',5)
+   box(135,526,270,38,'#020a1acf',18);text(good?'اضغط هسّا!':'استنّى المؤشّر الأخضر',270,545,18,good?'#ceff55':'white')
   }
   if(p==='gas'&&a<1.23){
    c.save();c.globalAlpha=clip(1-a/1.23)
