@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex,nofollow,noarchive,nosnippet">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#050b19">
+  <title>دخول خاص | BELMO</title>
+  <style>
+    body { margin:0; min-height:100vh; min-height:100dvh; display:grid; place-items:center; background:#050b19; color:#ecf8ff; font:1.1rem/1.7 system-ui,sans-serif; text-align:center }
+    a { color:#51defe; text-underline-offset:5px }
+  </style>
+</head>
+<body>
+  <main>
+    <p>جاري فتح النسخة الخاصة…</p>
+    <a id="launch" href="https://belmo-flock.max083522.chatgpt.site/" rel="noreferrer nofollow">اضغط هون إذا ما فتحت تلقائيًا</a>
+  </main>
+  <script>
+    const link = document.getElementById('launch');
+    const target = new URL(link.href);
+    const room = new URLSearchParams(location.search).get('room');
+    if (/^[0-9]{6}$/.test(room)) target.searchParams.set('room', room);
+    link.href = target.href;
+    location.replace(link.href);
+  </script>
+</body>
+</html>
